@@ -1,13 +1,13 @@
 # GRUB : Epitech Custom Themes
 ## Available Themes
 ### Epitech Black Blue
-![Epitech Black Blue Background](https://github.com/TheCodeArchivist/GRUB-Epitech-CustomThemes/blob/main/epitech-black-blue/background.png?raw=true)
+![Epitech Black Blue Background](https://github.com/liam-colle/GRUB-Epitech-CustomThemes/blob/main/epitech-black-blue/background.png?raw=true)
 ### Epitech Blue Black
-![Epitech Blue Black Background](https://github.com/TheCodeArchivist/GRUB-Epitech-CustomThemes/blob/main/epitech-blue-black/background.png?raw=true)
+![Epitech Blue Black Background](https://github.com/liam-colle/GRUB-Epitech-CustomThemes/blob/main/epitech-blue-black/background.png?raw=true)
 ### Epitech Blue White
-![Epitech Blue White Background](https://github.com/TheCodeArchivist/GRUB-Epitech-CustomThemes/blob/main/epitech-blue-white/background.png?raw=true)
+![Epitech Blue White Background](https://github.com/liam-colle/GRUB-Epitech-CustomThemes/blob/main/epitech-blue-white/background.png?raw=true)
 ### Epitech White Blue
-![Epitech White Blue Background](https://github.com/TheCodeArchivist/GRUB-Epitech-CustomThemes/blob/main/epitech-white-blue/background.png?raw=true)
+![Epitech White Blue Background](https://github.com/liam-colle/GRUB-Epitech-CustomThemes/blob/main/epitech-white-blue/background.png?raw=true)
 ---
 
 ## How to install
